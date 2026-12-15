@@ -77,7 +77,7 @@ a:focus { color: var(--accent-dark); }
   flex-wrap: wrap;
   align-items: center;
   gap: 26px;
-  font-size: 0.92rem;
+  font-size: clamp(1.15rem, 2vw, 1.42rem);
 }
 
 .site-nav a {
@@ -252,6 +252,28 @@ h1 {
   margin: 0 0 17px;
 }
 
+.abstract-toggle {
+  padding: 7px 12px 6px;
+  border: 1px solid var(--accent);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.abstract-toggle:hover,
+.abstract-toggle:focus-visible {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.abstract-panel { margin-top: 16px; }
+
+.abstract-panel[hidden] { display: none; }
+
 .paper-links {
   display: flex;
   flex-wrap: wrap;
@@ -304,3 +326,4 @@ footer {
   .research { padding-top: 46px; }
 
 }
+
