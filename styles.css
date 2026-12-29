@@ -232,7 +232,7 @@ h1 {
 
 .paper-coauthor {
   color: var(--muted);
-  font-size: 0.78em;
+  font-size: inherit;
   font-weight: 400;
 }
 
@@ -273,6 +273,20 @@ h1 {
 .abstract-panel { margin-top: 16px; }
 
 .abstract-panel[hidden] { display: none; }
+
+.paper-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}
+
+.paper-actions a {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
 
 .paper-links {
   display: flex;
