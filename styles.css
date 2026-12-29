@@ -178,9 +178,6 @@ h1 {
 }
 
 .section-heading {
-  display: grid;
-  grid-template-columns: minmax(170px, 0.38fr) minmax(0, 1fr);
-  gap: 42px;
   margin-bottom: 46px;
 }
 
@@ -191,16 +188,10 @@ h1 {
   line-height: 1.08;
 }
 
-.section-intro {
-  align-self: end;
-  max-width: 660px;
-  margin: 0;
-  color: var(--muted);
-}
-
 .research-group { margin: 0 0 72px; }
 
 .research-group h2 {
+  color: var(--accent);
   margin: 0;
   padding: 0 0 12px;
   border-bottom: 2px solid var(--accent);
@@ -222,8 +213,8 @@ h1 {
   line-height: 1.32;
 }
 
-.paper-title a {
-  color: var(--accent);
+.paper-title > a {
+  color: var(--ink);
   text-decoration: none;
 }
 
@@ -331,11 +322,6 @@ footer {
   }
 
   .portrait { width: min(100%, 380px); }
-
-  .section-heading {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
 
   .research { padding-top: 46px; }
 
