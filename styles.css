@@ -202,8 +202,11 @@ h1 {
 }
 
 .paper {
-  padding: 34px 0 38px;
-  border-bottom: 1px solid var(--rule);
+  margin-top: 20px;
+  padding: clamp(18px, 2.5vw, 28px);
+  background: #FFFCF6;
+  border: 1px solid rgba(0, 74, 174, 0.22);
+  border-radius: 8px;
 }
 
 .paper-title {
